@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Office Energy Monitor</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>Office Energy Monitor</h1>
+        <p id="last-updated">Waiting for live data...</p>
+      </div>
+      <div class="connection-pill" id="connection-status">Connecting</div>
+    </header>
+
+    <main class="dashboard">
+      <section class="summary-grid" aria-label="Summary">
+        <article class="summary-card">
+          <span>Total Power</span>
+          <strong id="total-power">0W</strong>
+        </article>
+        <article class="summary-card">
+          <span>Daily Usage</span>
+          <strong id="daily-usage">0.000 kWh</strong>
+        </article>
+        <article class="summary-card">
+          <span>Active Devices</span>
+          <strong id="active-devices">0</strong>
+        </article>
+        <article class="summary-card">
+          <span>Active Alerts</span>
+          <strong id="active-alerts">0</strong>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <div class="panel">
+          <div class="panel-heading">
+            <h2>Room Power</h2>
+          </div>
+          <div class="room-power-list" id="room-power-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-heading">
+            <h2>Demo Controls</h2>
+          </div>
+          <div class="demo-controls">
+            <button id="randomize-btn">Randomize devices</button>
+            <button id="force-alert-btn">Force alert</button>
+            <button id="reset-btn">Reset simulation</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Office Layout</h2>
+        </div>
+        <div class="office-layout" id="office-layout"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Live Device Status</h2>
+        </div>
+        <div class="device-groups" id="device-groups"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Active Alerts</h2>
+        </div>
+        <div class="alerts-list" id="alerts-list">No active alerts.</div>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

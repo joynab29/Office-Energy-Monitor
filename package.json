@@ -1,0 +1,24 @@
+{
+  "name": "office-energy-monitor",
+  "version": "1.0.0",
+  "description": "One-day hackathon MVP for live office energy monitoring with Express, Socket.IO, and Discord.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "energy-monitor",
+    "office",
+    "socket.io",
+    "discord-bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
